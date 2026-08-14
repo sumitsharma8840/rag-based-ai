@@ -1,0 +1,2977 @@
+[
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 0.0,
+        "end": 4.5600000000000005,
+        "text": " Today's video we will go to audio, video and media elements in HTML"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 4.5600000000000005,
+        "end": 10.56,
+        "text": " We saw in our very first video that we can embed videos inside HTML"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 10.56,
+        "end": 13.36,
+        "text": " Today I will tell you how to auto play video in HTML"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 13.36,
+        "end": 15.6,
+        "text": " How to auto play mutated video in HTML"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 15.6,
+        "end": 19.88,
+        "text": " And how to enable and disable video of video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 19.88,
+        "end": 22.6,
+        "text": " Along with that we will also see about audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 22.6,
+        "end": 25.52,
+        "text": " How to show video in the video in the video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 25.52,
+        "end": 28.560000000000002,
+        "text": " So, do like this video and do not forget to subscribe to this video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 28.56,
+        "end": 31.68,
+        "text": " Because I have used examples for video tags"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 31.68,
+        "end": 32.879999999999995,
+        "text": " They are very good at making videos"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 32.879999999999995,
+        "end": 35.28,
+        "text": " Let's go to video screen and let's roll the intro"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 44.28,
+        "end": 47.12,
+        "text": " Friends, this time I have made a video called folder"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 47.12,
+        "end": 51.519999999999996,
+        "text": " And I will not waste time to open and open the video with code"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 51.519999999999996,
+        "end": 53.76,
+        "text": " In fact, I will make an indexed stream"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 53.76,
+        "end": 56.72,
+        "text": " And today's video is video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 56.8,
+        "end": 61.28,
+        "text": " How to play video in HTML file"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 61.28,
+        "end": 63.28,
+        "text": " How to play video in audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 63.28,
+        "end": 65.28,
+        "text": " How to play video in media"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 65.28,
+        "end": 68.32,
+        "text": " So, to add video in one straight forward"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 68.32,
+        "end": 70.32,
+        "text": " I will copy it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 70.32,
+        "end": 72.32,
+        "text": " Which is our video tag"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 72.32,
+        "end": 74.32,
+        "text": " It has a SRC attribute"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 74.32,
+        "end": 76.32,
+        "text": " And some other attributes"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 76.32,
+        "end": 78.32,
+        "text": " I will show you in the video description"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 78.32,
+        "end": 79.12,
+        "text": " Before I tell you"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 79.12,
+        "end": 81.12,
+        "text": " That you will write the video in such a way"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 81.12,
+        "end": 83.12,
+        "text": " So, if you have video mp4"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 83.12,
+        "end": 84.32,
+        "text": " You will play with it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 84.32,
+        "end": 85.92,
+        "text": " I have video mp4"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 85.92,
+        "end": 88.48,
+        "text": " So, let's see here and I have put it here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 88.48,
+        "end": 90.72,
+        "text": " And I will preview it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 90.72,
+        "end": 93.12,
+        "text": " And you can see here that this video has come"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 93.12,
+        "end": 95.68,
+        "text": " Now, there is a lot of video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 95.68,
+        "end": 97.68,
+        "text": " So, what can I do?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 97.68,
+        "end": 99.68,
+        "text": " So, I can say that this is bit"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 99.68,
+        "end": 101.68,
+        "text": " It is equal to 555 pixels"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 101.68,
+        "end": 104.16,
+        "text": " And as I will do 555 pixels"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 104.16,
+        "end": 105.68,
+        "text": " In fact, I need to write px"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 105.68,
+        "end": 106.8,
+        "text": " I will do only 555"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 106.8,
+        "end": 109.04,
+        "text": " As I do not need to write px"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 109.04,
+        "end": 111.52000000000001,
+        "text": " Here we do not need to write px"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 111.52000000000001,
+        "end": 115.52000000000001,
+        "text": " So, as I do this, I will do this in an instant"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 115.92,
+        "end": 117.75999999999999,
+        "text": " I will do 555 pixels"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 117.75999999999999,
+        "end": 119.75999999999999,
+        "text": " So, I will do this in a small way"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 119.75999999999999,
+        "end": 121.75999999999999,
+        "text": " I will do 255 pixels"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 121.75999999999999,
+        "end": 123.75999999999999,
+        "text": " And you can see here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 123.75999999999999,
+        "end": 125.75999999999999,
+        "text": " I will play like this"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 125.75999999999999,
+        "end": 127.75999999999999,
+        "text": " I can play like this"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 127.75999999999999,
+        "end": 128.56,
+        "text": " I have a good road"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 128.56,
+        "end": 129.76,
+        "text": " What is my name?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 129.76,
+        "end": 131.76,
+        "text": " What is your name?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 131.76,
+        "end": 133.76,
+        "text": " Where did you go to?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 133.76,
+        "end": 135.76,
+        "text": " I have a lot of places in the US"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 135.76,
+        "end": 137.76,
+        "text": " What is your name?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 137.76,
+        "end": 139.76,
+        "text": " You can play like this"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 139.76,
+        "end": 141.76,
+        "text": " There are some attributes here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 141.76,
+        "end": 143.76,
+        "text": " You can use a video tag"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 143.76,
+        "end": 145.76,
+        "text": " You can download it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 145.76,
+        "end": 147.76,
+        "text": " You can download it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 147.76,
+        "end": 149.76,
+        "text": " You can download it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 149.76,
+        "end": 151.76,
+        "text": " You can mute it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 151.76,
+        "end": 153.76,
+        "text": " You can do picture and picture"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 153.76,
+        "end": 155.76,
+        "text": " This is automatically provided"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 155.76,
+        "end": 157.76,
+        "text": " But I will tell you about some attributes"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 157.76,
+        "end": 159.76,
+        "text": " You can find out"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 159.76,
+        "end": 161.76,
+        "text": " Here you can find the video file"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 161.76,
+        "end": 165.76,
+        "text": " This video file can be used from external URL"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 165.76,
+        "end": 167.76,
+        "text": " If I have downloaded some more videos"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 167.76,
+        "end": 169.76,
+        "text": " I can download one of them"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 169.76,
+        "end": 171.76,
+        "text": " I mean, it is not necessary"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 171.76,
+        "end": 173.76,
+        "text": " You can also use the file on your server"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 173.76,
+        "end": 175.76,
+        "text": " You can also use the third party"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 175.76,
+        "end": 177.76,
+        "text": " What controls do you use?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 177.76,
+        "end": 179.76,
+        "text": " Ads video controls like play, pause and volume"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 179.76,
+        "end": 181.76,
+        "text": " Because we have seen here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 181.76,
+        "end": 183.76,
+        "text": " In the video where you will see"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 183.76,
+        "end": 185.76,
+        "text": " You are seeing controls"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 185.76,
+        "end": 187.76,
+        "text": " What is this?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 187.76,
+        "end": 189.76,
+        "text": " It looks like a browser automatically"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 189.76,
+        "end": 191.76,
+        "text": " What will be your control and what will not"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 191.76,
+        "end": 193.76,
+        "text": " Then what will you do?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 193.76,
+        "end": 195.76,
+        "text": " You will play automatically"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 195.76,
+        "end": 197.76,
+        "text": " If I put it here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 197.76,
+        "end": 199.76,
+        "text": " I will put it here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 199.76,
+        "end": 201.76,
+        "text": " How is the market road going?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 201.76,
+        "end": 203.76,
+        "text": " It is going to be good"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 203.76,
+        "end": 205.76,
+        "text": " You can see how the auto play is"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 205.76,
+        "end": 207.76,
+        "text": " I will put it here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 207.76,
+        "end": 209.76,
+        "text": " And the next attribute is loop"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 209.76,
+        "end": 211.76,
+        "text": " This time"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 211.76,
+        "end": 213.76,
+        "text": " The video is played"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 213.76,
+        "end": 215.76,
+        "text": " It will be loop"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 215.76,
+        "end": 217.76,
+        "text": " I will show you"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 217.76,
+        "end": 219.76,
+        "text": " The next attribute is the loop"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 219.76,
+        "end": 221.76,
+        "text": " This is the start"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 221.76,
+        "end": 223.76,
+        "text": " When I finished it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 223.76,
+        "end": 225.76,
+        "text": " This is the start"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 225.76,
+        "end": 227.76,
+        "text": " This loop is done"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 227.76,
+        "end": 229.76,
+        "text": " The next attribute is mutate"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 229.76,
+        "end": 231.76,
+        "text": " If I put mutate here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 231.76,
+        "end": 233.76,
+        "text": " Sometimes we want video mutate"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 233.76,
+        "end": 235.76,
+        "text": " In fact, when I add videos here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 235.76,
+        "end": 237.76,
+        "text": " I add code with read.com"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 237.76,
+        "end": 239.76,
+        "text": " And I do something to demonstrate"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 239.76,
+        "end": 241.76,
+        "text": " I am using mutate attribute"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 241.76,
+        "end": 243.76,
+        "text": " I don't want"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 243.76,
+        "end": 245.76,
+        "text": " When I recorded video, I will explain"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 245.76,
+        "end": 247.76,
+        "text": " For example, I want to show you"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 247.76,
+        "end": 249.76,
+        "text": " This is the element"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 249.76,
+        "end": 251.76,
+        "text": " I will highlight this video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 251.76,
+        "end": 253.76,
+        "text": " I have to add audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 253.76,
+        "end": 257.76,
+        "text": " You can use mutate attribute in your websites"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 257.76,
+        "end": 259.76,
+        "text": " Postar is very important"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 259.76,
+        "end": 261.76,
+        "text": " If I have a image"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 261.76,
+        "end": 263.76,
+        "text": " Download.jpg"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 263.76,
+        "end": 265.76,
+        "text": " If I write here"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 265.76,
+        "end": 267.76,
+        "text": " Postar is equal to"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 267.76,
+        "end": 269.76,
+        "text": " Download.jpg"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 269.76,
+        "end": 271.76,
+        "text": " If I play this postar"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 271.76,
+        "end": 273.76,
+        "text": " I will play this postar"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 273.76,
+        "end": 275.76,
+        "text": " It is like thumbnail"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 275.76,
+        "end": 277.76,
+        "text": " It is like this"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 277.76,
+        "end": 279.76,
+        "text": " You can use this"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 279.76,
+        "end": 281.76,
+        "text": " You can use it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 281.76,
+        "end": 283.76,
+        "text": " You can specify the video's dimension"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 283.76,
+        "end": 285.76,
+        "text": " I have already seen both the height"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 285.76,
+        "end": 287.76,
+        "text": " I hope you have understood"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 287.76,
+        "end": 289.76,
+        "text": " I hope you have understood"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 289.76,
+        "end": 293.76,
+        "text": " After this, I want to tell you"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 293.76,
+        "end": 295.76,
+        "text": " This is the audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 295.76,
+        "end": 297.76,
+        "text": " For all the attributes of your video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 297.76,
+        "end": 299.76,
+        "text": " I want to make a website"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 299.76,
+        "end": 301.76,
+        "text": " If you want to give any quiz in the end of this video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 301.76,
+        "end": 303.76,
+        "text": " Please listen to it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 303.76,
+        "end": 305.76,
+        "text": " I will add some quiz in the end"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 305.76,
+        "end": 307.76,
+        "text": " I will add some quiz in the end of this video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 307.76,
+        "end": 309.76,
+        "text": " I will also add this in the end of this video"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 309.76,
+        "end": 311.76,
+        "text": " This is very important"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 311.76,
+        "end": 312.76,
+        "text": " On\u600e\u6a23"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 312.76,
+        "end": 313.76,
+        "text": " Lick"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 313.76,
+        "end": 336.14,
+        "text": " One \ucc3e"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 336.14,
+        "end": 340.14,
+        "text": " I can set the volume of the controls and play the audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 340.14,
+        "end": 342.14,
+        "text": " What is the problem of the audio?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 342.14,
+        "end": 344.14,
+        "text": " I can mute the audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 344.14,
+        "end": 346.14,
+        "text": " I can't do this"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 346.14,
+        "end": 348.14,
+        "text": " I can do it again"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 348.14,
+        "end": 350.14,
+        "text": " I can't see the problem of the audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 350.14,
+        "end": 352.14,
+        "text": " So what will we do now?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 352.14,
+        "end": 356.14,
+        "text": " We will see the attributes of this audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 356.14,
+        "end": 358.14,
+        "text": " You can see the source video file"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 358.14,
+        "end": 360.14,
+        "text": " Now you can see the controls of the audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 360.14,
+        "end": 362.14,
+        "text": " I will see the play of the audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 362.14,
+        "end": 364.14,
+        "text": " What will we do now?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 364.14,
+        "end": 366.14,
+        "text": " What will we play for this screen?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 366.14,
+        "end": 370.14,
+        "text": " I have seen what is the chip on the audio"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 370.14,
+        "end": 374.14,
+        "text": " What will we play for the audio?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 374.14,
+        "end": 378.14,
+        "text": " We will do the next attribute"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 378.14,
+        "end": 380.14,
+        "text": " What will we do?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 380.14,
+        "end": 382.14,
+        "text": " We'll repeat it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 382.14,
+        "end": 384.14,
+        "text": " We will do it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 384.14,
+        "end": 386.14,
+        "text": " What's the chip in the chip?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 386.14,
+        "end": 388.14,
+        "text": " What's the chip?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 388.14,
+        "end": 390.14,
+        "text": " What's the chip?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 390.14,
+        "end": 392.14,
+        "text": " So, you said this repeat is done once."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 392.14,
+        "end": 394.14,
+        "text": " Then, after that, it was done twice."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 394.14,
+        "end": 396.14,
+        "text": " Because I have already looped it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 396.14,
+        "end": 398.14,
+        "text": " So, you have seen this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 398.14,
+        "end": 400.14,
+        "text": " I have looped the Sachin.mp3."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 400.14,
+        "end": 402.14,
+        "text": " Once again, it was done."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 402.14,
+        "end": 404.14,
+        "text": " What is Sachin?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 404.14,
+        "end": 406.14,
+        "text": " He was saying it again and again."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 406.14,
+        "end": 408.14,
+        "text": " Because this MP3 is done once and again."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 408.14,
+        "end": 410.14,
+        "text": " So, in some cases,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 410.14,
+        "end": 414.14,
+        "text": " when you want this MP3 to repeat,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 414.14,
+        "end": 416.14,
+        "text": " then if you want your MP3 to repeat,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 416.14,
+        "end": 418.14,
+        "text": " then you can use this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 418.14,
+        "end": 422.14,
+        "text": " Then, what will you do to mute the audio?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 422.14,
+        "end": 424.14,
+        "text": " And definitely, you don't want to do this by default."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 424.14,
+        "end": 426.14,
+        "text": " Your audio mute is in most of the cases."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 426.14,
+        "end": 428.14,
+        "text": " But, we will never want"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 428.14,
+        "end": 432.14,
+        "text": " the audio muted and we can use it here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 432.14,
+        "end": 434.14,
+        "text": " The one who doesn't want to hear and mute it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 434.14,
+        "end": 435.14,
+        "text": " Sachin, what is this?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 435.14,
+        "end": 437.14,
+        "text": " We do this when multiple audio users are using."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 437.14,
+        "end": 440.14,
+        "text": " You can mute the audio with a touch of audio."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 440.14,
+        "end": 442.14,
+        "text": " The one who can mute your user"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 442.14,
+        "end": 444.14,
+        "text": " and play and mute it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 444.14,
+        "end": 446.14,
+        "text": " So, you can control it in your hand."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 446.14,
+        "end": 447.14,
+        "text": " If you want, you can use this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 447.14,
+        "end": 448.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 448.14,
+        "end": 449.14,
+        "text": " It's all about this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 449.14,
+        "end": 452.14,
+        "text": " So, I hope you have enjoyed this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 452.14,
+        "end": 454.14,
+        "text": " You will be able to use the preload."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 454.14,
+        "end": 456.14,
+        "text": " The most confusing attribute."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 456.14,
+        "end": 458.14,
+        "text": " That's why I explained this code with the .com."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 458.14,
+        "end": 460.14,
+        "text": " The preload attribute is that"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 460.14,
+        "end": 461.14,
+        "text": " this can be used."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 461.14,
+        "end": 463.14,
+        "text": " The first one can be used."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 463.14,
+        "end": 464.14,
+        "text": " This is the default value."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 464.14,
+        "end": 467.14,
+        "text": " It indicates that the browser should not preload the audio at all."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 467.14,
+        "end": 469.14,
+        "text": " Preload means,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 469.14,
+        "end": 472.14,
+        "text": " if you want to fetch the browser data,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 472.14,
+        "end": 474.14,
+        "text": " then you will use the preload attribute."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 474.14,
+        "end": 476.14,
+        "text": " Otherwise, you will not use the preload attribute."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 476.14,
+        "end": 479.14,
+        "text": " Preload is equal to the default value."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 479.14,
+        "end": 481.14,
+        "text": " Preload is equal to the metadata."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 481.14,
+        "end": 483.14,
+        "text": " The browser does not only have the metadata."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 483.14,
+        "end": 485.14,
+        "text": " The audio file will be preloaded"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 485.14,
+        "end": 487.14,
+        "text": " about the information about the audio file."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 487.14,
+        "end": 489.14,
+        "text": " And what will be done by auto?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 489.14,
+        "end": 491.14,
+        "text": " The browser will preload the entire audio."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 491.14,
+        "end": 493.14,
+        "text": " So, if the preload is equal to auto,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 493.14,
+        "end": 495.14,
+        "text": " then it will be downloaded."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 495.14,
+        "end": 497.14,
+        "text": " And automatically it will be loaded."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 497.14,
+        "end": 499.14,
+        "text": " So that whenever the user plays it,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 499.14,
+        "end": 500.14,
+        "text": " it will be saved."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 500.14,
+        "end": 502.14,
+        "text": " So, the attribute attribute is done."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 502.14,
+        "end": 504.14,
+        "text": " And it is very difficult to use the preload attribute."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 504.14,
+        "end": 507.14,
+        "text": " So, you should know what is the preload attribute."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 507.14,
+        "end": 510.14,
+        "text": " Before we start, I want you to share this playlist with your friends."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 510.14,
+        "end": 513.14,
+        "text": " I am seeing that it is very difficult to get the interest."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 513.14,
+        "end": 515.14,
+        "text": " We are going to start the videos."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 515.14,
+        "end": 518.14,
+        "text": " I hope you liked this video."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 518.14,
+        "end": 519.14,
+        "text": " And with that,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 519.14,
+        "end": 521.14,
+        "text": " just like you are doing this repository,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 521.14,
+        "end": 523.14,
+        "text": " you are doing it as well."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 523.14,
+        "end": 526.14,
+        "text": " Your star will help you to get the likes of your star."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 526.14,
+        "end": 528.14,
+        "text": " I will get the free courses."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 528.14,
+        "end": 531.14,
+        "text": " So, this was about audio and video tags."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 531.14,
+        "end": 533.14,
+        "text": " I told you all the attributes."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 533.14,
+        "end": 535.14,
+        "text": " And you guys definitely use this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 535.14,
+        "end": 537.14,
+        "text": " I will give you all the images."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 537.14,
+        "end": 539.14,
+        "text": " So that you can try out these things."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 539.14,
+        "end": 541.14,
+        "text": " Many people asked us,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 541.14,
+        "end": 543.14,
+        "text": " can we use the template?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 543.14,
+        "end": 545.14,
+        "text": " I have not used it in this course."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 545.14,
+        "end": 547.14,
+        "text": " But, Replay.com is an amazing website."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 547.14,
+        "end": 550.14,
+        "text": " If you want to use it in your phone,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 550.14,
+        "end": 552.14,
+        "text": " if you want to use HTML,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 552.14,
+        "end": 555.14,
+        "text": " and also for the app of Replay, iOS, Android,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 555.14,
+        "end": 556.14,
+        "text": " then you can try it out."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 556.14,
+        "end": 557.14,
+        "text": " Many people asked me,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 557.14,
+        "end": 559.14,
+        "text": " how to record in your phone?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 559.14,
+        "end": 561.14,
+        "text": " But, what I am trying to do now is"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 561.14,
+        "end": 563.14,
+        "text": " that most of the people who want to use it"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 563.14,
+        "end": 565.14,
+        "text": " prefer it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 565.14,
+        "end": 567.14,
+        "text": " So, I have made videos in VS programming."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 567.14,
+        "end": 570.14,
+        "text": " But, personally, I use the template."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 570.14,
+        "end": 572.14,
+        "text": " And also, there are videos in the template."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 572.14,
+        "end": 574.14,
+        "text": " Next topic is SVG."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 574.14,
+        "end": 576.14,
+        "text": " What is SVG?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 576.14,
+        "end": 578.14,
+        "text": " SVG is a format,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 578.14,
+        "end": 580.14,
+        "text": " which you can create an image."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 580.14,
+        "end": 583.14,
+        "text": " It is a very high graphics vector image."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 583.14,
+        "end": 586.14,
+        "text": " So, you can make it in a circle."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 586.14,
+        "end": 589.14,
+        "text": " So, SVG is used in the same way,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 589.14,
+        "end": 591.14,
+        "text": " which is used in the same way."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 591.14,
+        "end": 593.14,
+        "text": " I am using IMG."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 593.14,
+        "end": 595.14,
+        "text": " If I add SVG here, then SVG will come here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 595.14,
+        "end": 597.14,
+        "text": " So, this is the circle and SVG."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 597.14,
+        "end": 600.14,
+        "text": " Here, video, audio, SVG,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 600.14,
+        "end": 602.14,
+        "text": " these are the online elements."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 602.14,
+        "end": 604.14,
+        "text": " So, we are looking at the online."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 604.14,
+        "end": 606.14,
+        "text": " Now, we have seen here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 606.14,
+        "end": 607.14,
+        "text": " Now, what is here?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 607.14,
+        "end": 609.14,
+        "text": " You can save SVG file from different."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 609.14,
+        "end": 611.14,
+        "text": " You can save SVG file from different."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 611.14,
+        "end": 613.14,
+        "text": " So, if I write here,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 613.14,
+        "end": 616.14,
+        "text": " that I am.SVG and SVG content is saved in SVG."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 617.14,
+        "end": 619.14,
+        "text": " So, if I write here, I will write this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 619.14,
+        "end": 621.14,
+        "text": " And I will write this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 621.14,
+        "end": 622.14,
+        "text": " IMG.SVG."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 622.14,
+        "end": 624.14,
+        "text": " So, you can see here,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 624.14,
+        "end": 626.14,
+        "text": " that I have not seen it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 626.14,
+        "end": 627.14,
+        "text": " If I write here,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 627.14,
+        "end": 630.14,
+        "text": " and write my SVG image,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 630.14,
+        "end": 633.14,
+        "text": " then you can see, that my SVG has come here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 633.14,
+        "end": 635.14,
+        "text": " But SVG is not able to see me."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 635.14,
+        "end": 636.14,
+        "text": " Why?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 636.14,
+        "end": 641.14,
+        "text": " It is because SVG is in the file in browser."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 642.14,
+        "end": 644.14,
+        "text": " And SVG file,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 644.14,
+        "end": 646.14,
+        "text": " you can see,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 646.14,
+        "end": 647.14,
+        "text": " in the browser, you can see,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 647.14,
+        "end": 649.14,
+        "text": " I will show you a declaration."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 649.14,
+        "end": 650.14,
+        "text": " So, I have written here,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 650.14,
+        "end": 652.14,
+        "text": " SVG file not showing."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 652.14,
+        "end": 653.14,
+        "text": " So, here,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 653.14,
+        "end": 654.14,
+        "text": " the stack and the answer,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 654.14,
+        "end": 655.14,
+        "text": " which you will tell you,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 655.14,
+        "end": 657.14,
+        "text": " you will have to write this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 657.14,
+        "end": 658.14,
+        "text": " I will show you."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 658.14,
+        "end": 659.14,
+        "text": " XML,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 659.14,
+        "end": 660.14,
+        "text": " something like this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 660.14,
+        "end": 662.14,
+        "text": " You will have to add this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 662.14,
+        "end": 664.14,
+        "text": " Name, space, declaration."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 664.14,
+        "end": 666.14,
+        "text": " So, SVG and you will have to add this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 666.14,
+        "end": 668.14,
+        "text": " And now, you can see,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 668.14,
+        "end": 669.14,
+        "text": " that SVG has seen."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 669.14,
+        "end": 670.14,
+        "text": " So, this is very important."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 670.14,
+        "end": 671.14,
+        "text": " And many people,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 671.14,
+        "end": 673.14,
+        "text": " when you will make websites in future,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 673.14,
+        "end": 674.14,
+        "text": " you will not have to do it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 674.14,
+        "end": 676.14,
+        "text": " So, I will definitely do it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 676.14,
+        "end": 677.14,
+        "text": " I will do it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 677.14,
+        "end": 678.14,
+        "text": " So, I am telling you,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 678.14,
+        "end": 680.14,
+        "text": " that in the first story,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 680.14,
+        "end": 682.14,
+        "text": " you have not had a problem."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 682.14,
+        "end": 683.14,
+        "text": " I have told you that,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 683.14,
+        "end": 684.14,
+        "text": " it is going to be solution."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 684.14,
+        "end": 685.14,
+        "text": " The next topic is,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 685.14,
+        "end": 686.14,
+        "text": " I frames."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 686.14,
+        "end": 687.14,
+        "text": " I frames are very simple,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 687.14,
+        "end": 690.14,
+        "text": " that you can embed a second website"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 690.14,
+        "end": 691.14,
+        "text": " from I frames."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 691.14,
+        "end": 692.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 692.14,
+        "end": 693.14,
+        "text": " As I want,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 693.14,
+        "end": 695.14,
+        "text": " I will embed this website."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 695.14,
+        "end": 696.14,
+        "text": " So, I can use this,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 696.14,
+        "end": 697.14,
+        "text": " using I frames."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 697.14,
+        "end": 699.14,
+        "text": " I will copy this,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 699.14,
+        "end": 701.14,
+        "text": " and paste it here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 701.14,
+        "end": 703.14,
+        "text": " And you can see,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 703.14,
+        "end": 705.14,
+        "text": " that the entire embed,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 705.14,
+        "end": 706.14,
+        "text": " from here,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 706.14,
+        "end": 708.14,
+        "text": " from I frame,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 708.14,
+        "end": 710.14,
+        "text": " you will definitely want,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 710.14,
+        "end": 711.14,
+        "text": " to embed in a bigger,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 711.14,
+        "end": 712.14,
+        "text": " but if you want,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 712.14,
+        "end": 713.14,
+        "text": " to embed,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 713.14,
+        "end": 715.14,
+        "text": " you can embed it in this way."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 715.14,
+        "end": 717.14,
+        "text": " I will add a little bit of height."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 717.14,
+        "end": 719.14,
+        "text": " So, width is equal to width."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 719.14,
+        "end": 720.14,
+        "text": " I will do width is equal to,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 720.14,
+        "end": 721.14,
+        "text": " let us say,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 721.14,
+        "end": 722.14,
+        "text": " 122, height is equal to,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 722.14,
+        "end": 723.14,
+        "text": " I will do 444."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 723.14,
+        "end": 724.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 724.14,
+        "end": 725.14,
+        "text": " Let us believe it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 725.14,
+        "end": 726.14,
+        "text": " So,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 726.14,
+        "end": 727.14,
+        "text": " it is going to be like this."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 727.14,
+        "end": 728.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 728.14,
+        "end": 729.14,
+        "text": " Now, definitely,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 729.14,
+        "end": 731.14,
+        "text": " this width was coming in this way."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 731.14,
+        "end": 732.14,
+        "text": " So, it is coming in this line."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 732.14,
+        "end": 734.14,
+        "text": " But I will add a little bit of height."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 734.14,
+        "end": 736.14,
+        "text": " Let me add a little bit of height."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 736.14,
+        "end": 738.14,
+        "text": " I will do 322."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 738.14,
+        "end": 739.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 739.14,
+        "end": 740.14,
+        "text": " So, see,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 740.14,
+        "end": 741.14,
+        "text": " this whole embed is here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 741.14,
+        "end": 742.14,
+        "text": " You can see,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 742.14,
+        "end": 744.14,
+        "text": " you can embed a website."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 744.14,
+        "end": 746.14,
+        "text": " You can embed a website."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 746.14,
+        "end": 748.14,
+        "text": " You can embed a website."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 748.14,
+        "end": 750.14,
+        "text": " You can embed a website."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 750.14,
+        "end": 752.14,
+        "text": " You can use it as an I frame."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 752.14,
+        "end": 754.14,
+        "text": " If you want to embed a video,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 754.14,
+        "end": 755.14,
+        "text": " you can do it here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 755.14,
+        "end": 756.14,
+        "text": " At this point,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 756.14,
+        "end": 757.14,
+        "text": " you will share it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 757.14,
+        "end": 759.14,
+        "text": " It comes here at that time."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 759.14,
+        "end": 760.14,
+        "text": " I will show you."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 760.14,
+        "end": 762.14,
+        "text": " I want to start here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 762.14,
+        "end": 763.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 763.14,
+        "end": 765.14,
+        "text": " I will start this video."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 765.14,
+        "end": 767.14,
+        "text": " So, I will click on share."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 767.14,
+        "end": 769.14,
+        "text": " I will click embed in the share."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 769.14,
+        "end": 771.14,
+        "text": " I will start at 1219."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 771.14,
+        "end": 772.14,
+        "text": " I will copy it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 772.14,
+        "end": 773.14,
+        "text": " I will click copy button."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 773.14,
+        "end": 775.14,
+        "text": " And I will put it in my code."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 775.14,
+        "end": 777.14,
+        "text": " I will comment in this I frame."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 777.14,
+        "end": 779.14,
+        "text": " I will put it in the bottom of the I frame."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 779.14,
+        "end": 780.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 780.14,
+        "end": 781.14,
+        "text": " I will drop the word."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 781.14,
+        "end": 782.14,
+        "text": " So,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 782.14,
+        "end": 783.14,
+        "text": " I will drop the code in the size."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 783.14,
+        "end": 786.14,
+        "text": " Now, I will paste it."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 786.14,
+        "end": 788.14,
+        "text": " I will show you."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 788.14,
+        "end": 790.14,
+        "text": " See, this video is embed."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 790.14,
+        "end": 791.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 791.14,
+        "end": 793.14,
+        "text": " So, I hope you will understand."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 793.14,
+        "end": 794.14,
+        "text": " And,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 794.14,
+        "end": 796.14,
+        "text": " media is only available in HTML."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 796.14,
+        "end": 797.14,
+        "text": " It is pretty much."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 797.14,
+        "end": 801.14,
+        "text": " All the videos are available on the list."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 801.14,
+        "end": 802.14,
+        "text": " But, pretty much,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 802.14,
+        "end": 803.14,
+        "text": " that's all about media."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 803.14,
+        "end": 804.14,
+        "text": " HTML is audio,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 804.14,
+        "end": 805.14,
+        "text": " media is not available."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 805.14,
+        "end": 808.14,
+        "text": " This is what you will use in 95% of the time."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 808.14,
+        "end": 809.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 809.14,
+        "end": 810.14,
+        "text": " Now, I will give you a quick quiz."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 810.14,
+        "end": 812.14,
+        "text": " And your quiz is"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 812.14,
+        "end": 814.14,
+        "text": " create a website"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 814.14,
+        "end": 817.14,
+        "text": " which shows videos of different categories."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 817.14,
+        "end": 818.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 818.14,
+        "end": 819.14,
+        "text": " And,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 819.14,
+        "end": 821.14,
+        "text": " audio of different categories."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 821.14,
+        "end": 822.14,
+        "text": " You can use"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 822.14,
+        "end": 824.14,
+        "text": " YouTube videos in an I frame."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 824.14,
+        "end": 826.14,
+        "text": " Using YouTube's embedding feature."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 826.14,
+        "end": 827.14,
+        "text": " Okay?"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 827.14,
+        "end": 829.14,
+        "text": " So, what you have to do is"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 829.14,
+        "end": 831.14,
+        "text": " you have to make a website"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 831.14,
+        "end": 833.14,
+        "text": " in which you will get a lot of content."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 833.14,
+        "end": 835.14,
+        "text": " Now, you will use video audio tags"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 835.14,
+        "end": 837.14,
+        "text": " and use this shared feature."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 837.14,
+        "end": 838.14,
+        "text": " In this way,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 838.14,
+        "end": 840.14,
+        "text": " I have embedded this video here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 840.14,
+        "end": 841.14,
+        "text": " You can also embed it here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 841.14,
+        "end": 843.14,
+        "text": " And, you can create a lot of great websites"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 843.14,
+        "end": 844.14,
+        "text": " and show it to me."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 844.14,
+        "end": 846.14,
+        "text": " You can give me a comment of the GITEP."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 846.14,
+        "end": 850.14,
+        "text": " And, you can also explain it to me."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 850.14,
+        "end": 852.14,
+        "text": " But, you can try to attempt this quiz."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 852.14,
+        "end": 853.14,
+        "text": " And, in the comment section,"
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 853.14,
+        "end": 854.14,
+        "text": " write a sigma batch."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 854.14,
+        "end": 856.14,
+        "text": " Access this playlist."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 856.14,
+        "end": 857.14,
+        "text": " Like the video."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 857.14,
+        "end": 859.14,
+        "text": " Write a sigma batch."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 859.14,
+        "end": 860.14,
+        "text": " Now, I will end this video here."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 860.14,
+        "end": 862.14,
+        "text": " Thank you so much guys for watching this video."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 862.14,
+        "end": 865.14,
+        "text": " And, I will see you next time."
+    },
+    {
+        "number": "10",
+        "title": "Video, Audio & Media in HTML \uff5c Sigma Web Development Course - Tutorial #10 [XZwBNDGuWGU]",
+        "start": 871.14,
+        "end": 872.14,
+        "text": " Bye."
+    }
+]
